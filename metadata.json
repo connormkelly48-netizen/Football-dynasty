@@ -1,0 +1,6 @@
+{
+  "name": "Dynasty - Football Manager",
+  "description": "A browser-based football management game where you spin for a club, draft your historical squad, simulate matches, manage transfers, and build a multi-season trophy legacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
